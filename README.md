@@ -1,6 +1,6 @@
 # kevin-agent-hub
-![CI](https://github.com/Kev5501/kevin-agent-hub/actions/workflows/ci.yml/badge.svg?branch=main)
-![Agents](https://github.com/Kev5501/kevin-agent-hub/actions/workflows/run-agents.yml/badge.svg?branch=main&event=schedule)
+[![Agents](https://github.com/Kev5501/kevin-agent-hub/actions/workflows/run-agents.yml/badge.svg)](https://github.com/Kev5501/kevin-agent-hub/actions/workflows/run-agents.yml)
+[![Keepalive](https://github.com/Kev5501/kevin-agent-hub/actions/workflows/keepalive.yml/badge.svg)](https://github.com/Kev5501/kevin-agent-hub/actions/workflows/keepalive.yml)
 
 ## Overview
 
